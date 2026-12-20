@@ -1,0 +1,25 @@
+{
+  "name": "One Piece Power Source",
+  "identifier": "com.app.onepiecepower.source",
+  "sourceURL": "https://onepiecepower.github.io/onepiecepower-ios-app/apps.json",
+  "apps": [
+    {
+      "name": "One Piece Power",
+      "bundleIdentifier": "com.app.onepiecepower",
+      "developerName": "OPPower",
+      "subtitle": "News, capitoli ed episodi di anime e manga!",
+      "localizedDescription": "Scopri anime e manga con news, capitoli aggiornati, episodi di serie nuove e passate, curiosità, eventi e anticipazioni. Ricevi notifiche sui nuovi contenuti e goditi un'interfaccia semplice, chiara o scura, ideale per la lettura serale. Tutto il meglio del Giappone animato e disegnato sempre con te, ovunque!",
+      "iconURL": "https://raw.githubusercontent.com/onepiecepower/onepiecepower-ios-app/main/icon.png",
+      "tintColor": "#E4572E",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/onepiecepower/onepiecepower-ios-app/releases/download/v1.0/OPPower.ipa",
+          "size": 130181087,
+          "minOSVersion": "13.0"
+        }
+      ]
+    }
+  ]
+}
